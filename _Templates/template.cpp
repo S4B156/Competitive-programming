@@ -8,6 +8,10 @@ using pll = pair<ll, ll>;
 using vi = vector<int>;
 using vll = vector<ll>;
 
+#define rep(i, a, b) for (int i = (a); i < (b); ++i)
+#define per(i, a, b) for (int i = (b) - 1; i >= (a); --i)
+#define each(x, a) for (auto& x : a)
+
 #define all(x) (x).begin(), (x).end()
 #define sz(x) (int)(x).size()
 #define pb push_back
